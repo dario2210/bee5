@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.log
+*.jsonl
+.pytest_cache/
+pytest-cache-files-*/
+.venv/
+venv/
+results/
+bee5_live_state.json
+bee5_wfo_best_params.json

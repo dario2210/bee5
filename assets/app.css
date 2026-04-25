@@ -1,0 +1,25 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.bee5-drp .Select-control,
+.bee5-drp .Select-menu-outer,
+.bee5-drp .Select-value,
+.bee5-drp .Select-placeholder,
+.bee5-drp .Select-input,
+.bee5-drp .Select-option {
+  color: #0b1220 !important;
+}
+
+.bee5-drp .Select-control {
+  border-radius: 14px !important;
+  border: 1px solid rgba(131, 153, 179, 0.18) !important;
+}
+
+button:hover {
+  filter: brightness(1.08);
+}
