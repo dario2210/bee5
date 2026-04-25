@@ -12,4 +12,4 @@ COPY . .
 
 EXPOSE 8065
 
-CMD ["python", "bee5_dashboard.py", "--host", "0.0.0.0", "--port", "8065"]
+CMD ["gunicorn", "-b", "0.0.0.0:8065", "bee5_dashboard:server", "--workers", "1", "--threads", "4", "--timeout", "180"]
